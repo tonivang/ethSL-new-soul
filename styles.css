@@ -40,7 +40,7 @@
    - if you want a different background “look,” tweak the radial-gradient colors/opacity here
    - if you want a different site font, change font-family here */
 body {
-  font-family: ui-serif, system-ui, -apple-system, Baskerville, Times, Times-New-Roman, "Baskerville", serif;
+  font-family: Baskerville, ui-serif, system-ui, -apple-system, "Baskerville", Times, Times-New-Roman, Georgia, serif;
   color: var(--text);
   min-height: 100vh;
   background:
