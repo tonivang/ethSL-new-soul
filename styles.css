@@ -150,7 +150,7 @@ body {
   margin-bottom: 10px;
 }
 
-/* gradient highlight on "IS 270"
+/* gradient highlight on "IS 289"
    - change colors here if you want the accent text to be solid or different tones */
 .hero .accent {
   background: linear-gradient(90deg, #0c6363, #106363;
@@ -300,7 +300,7 @@ body {
   color: var(--link-hover);
 }
 
-/* AI HEADER BLOCK
+/* TK HEADER BLOCK
    - this controls the title/subtitle/link formatting at the top of ai.html */
 .TK-header {
   text-align: center;
