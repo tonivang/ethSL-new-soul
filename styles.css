@@ -11,7 +11,7 @@
    - if you want to change the overall color scheme, start HERE first
    - think of these as “theme settings” */
 :root {
-  --bg: #88d1d1;
+  --bg: #c7eeee;
 
   /* accent colors (used for headings, nav, links) */
   --accent: #003030;
